@@ -37,6 +37,11 @@ func init() {
 	workspaceCmd.GroupID = groupCore
 	repoCmd.GroupID = groupCore
 	skillCmd.GroupID = groupCore
+	autopilotCmd.GroupID = groupCore
+	chatCmd.GroupID = groupCore
+	inboxCmd.GroupID = groupCore
+	commentCmd.GroupID = groupCore
+	activityCmd.GroupID = groupCore
 
 	// Runtime commands
 	daemonCmd.GroupID = groupRuntime
@@ -50,6 +55,10 @@ func init() {
 	configCmd.GroupID = groupAdditional
 	updateCmd.GroupID = groupAdditional
 	versionCmd.GroupID = groupAdditional
+	patCmd.GroupID = groupAdditional
+	inviteCmd.GroupID = groupAdditional
+	pinCmd.GroupID = groupAdditional
+	reactCmd.GroupID = groupAdditional
 
 	rootCmd.AddCommand(issueCmd)
 	rootCmd.AddCommand(projectCmd)
@@ -57,6 +66,11 @@ func init() {
 	rootCmd.AddCommand(workspaceCmd)
 	rootCmd.AddCommand(repoCmd)
 	rootCmd.AddCommand(skillCmd)
+	rootCmd.AddCommand(autopilotCmd)
+	rootCmd.AddCommand(chatCmd)
+	rootCmd.AddCommand(inboxCmd)
+	rootCmd.AddCommand(commentCmd)
+	rootCmd.AddCommand(activityCmd)
 	rootCmd.AddCommand(daemonCmd)
 	rootCmd.AddCommand(runtimeCmd)
 	rootCmd.AddCommand(authCmd)
@@ -66,6 +80,10 @@ func init() {
 	rootCmd.AddCommand(configCmd)
 	rootCmd.AddCommand(updateCmd)
 	rootCmd.AddCommand(versionCmd)
+	rootCmd.AddCommand(patCmd)
+	rootCmd.AddCommand(inviteCmd)
+	rootCmd.AddCommand(pinCmd)
+	rootCmd.AddCommand(reactCmd)
 
 	initHelp(rootCmd)
 }
