@@ -354,7 +354,7 @@ func runAutopilotWrite(cmd *cobra.Command, id string, body map[string]any, mode 
 	defer cancel()
 
 	var (
-		result map[string]any
+		result  map[string]any
 		callErr error
 	)
 	if mode == "create" {
@@ -382,7 +382,7 @@ func runAutopilotTriggerWrite(cmd *cobra.Command, autopilotID, triggerID string,
 
 	path := "/api/autopilots/" + autopilotID + "/triggers"
 	var (
-		result map[string]any
+		result  map[string]any
 		callErr error
 	)
 	if mode == "update" {
